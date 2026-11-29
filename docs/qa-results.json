@@ -1,0 +1,162 @@
+{
+  "version": "2.2.0",
+  "browser": "144.0.7559.96",
+  "transport": "Chromium direct HTML rendering; simulated storage; navigation href inspection",
+  "results": [
+    {
+      "test": "Static links and HTML",
+      "status": "PASS",
+      "detail": "21 pages, 299 internal references"
+    },
+    {
+      "test": "Content preservation",
+      "status": "PASS",
+      "detail": "10 projects, 2 products; exact generated data"
+    },
+    {
+      "test": "Local HTTP",
+      "status": "BLOCKED",
+      "detail": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "test": "Browser URL navigation / actual LocalStorage origin",
+      "status": "BLOCKED",
+      "detail": "Browser administrator policy blocks local/file/synthetic URL navigation; in-memory Storage adapter used for logic tests."
+    },
+    {
+      "test": "Browser rendering",
+      "status": "PASS",
+      "detail": "21 actual HTML/CSS/JS renders; Chromium direct HTML rendering; simulated storage; navigation href inspection"
+    },
+    {
+      "test": "Responsive layout",
+      "status": "PASS",
+      "detail": "63 page-width + 18 window-width combinations"
+    },
+    {
+      "test": "Window and start controls",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "OS search, filter, detail href and return href",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "GitHub file explorer",
+      "status": "PASS",
+      "detail": "5 virtual files, 5 metadata files, search, sort, detail links, curated view"
+    },
+    {
+      "test": "Professional regression",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Purchase safeguards",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 01/03/16: terminal",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 02: logo",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 04: folder",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 05: keypad",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 06: blue simulation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 07: standalone and inline 404",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 08: trash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 09: music",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 10: night",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 11: explore",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 12: NPC",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 13: chase game",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 14: bug game",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 15: offline simulation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 17: time machine",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 18: RPG",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Egg 19/20: gated ending and message",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Storage adapter: rerender, cross-page and reset",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Mobile interaction",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Console errors",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "owner": "Joseph-Ai-py",
+  "snapshot": "2026-11-29",
+  "repositories": [
+    {
+      "name": "24dot75",
+      "url": "https://github.com/Joseph-Ai-py/24dot75",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "name": "Education",
+      "url": "https://github.com/Joseph-Ai-py/Education",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "name": "Game-Lab",
+      "url": "https://github.com/Joseph-Ai-py/Game-Lab",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "name": "Name_Tag",
+      "url": "https://github.com/Joseph-Ai-py/Name_Tag",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public"
+    },
+    {
+      "name": "Personal-Lab",
+      "url": "https://github.com/Joseph-Ai-py/Personal-Lab",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public"
+    }
+  ]
+}

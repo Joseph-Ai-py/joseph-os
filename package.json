@@ -1,0 +1,20 @@
+{
+  "name": "joseph-os",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "python3 -m http.server 4173 --directory dist",
+    "test": "python3 tests/qa.py",
+    "sync:repos": "node src/sync-repositories.mjs",
+    "build:cloudflare": "node src/sync-repositories.mjs --fallback && node src/build.mjs",
+    "test:unit": "node --test tests/sync.test.mjs",
+    "test:deploy": "python3 tests/deploy.py",
+    "test:live": "python3 tests/live.py",
+    "test:http": "python3 tests/http_smoke.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

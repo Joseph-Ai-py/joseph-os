@@ -1,0 +1,188 @@
+{
+  "profile": {
+    "brand": "JOSEPH.",
+    "tagline": "Think. Build. Create.",
+    "github": "https://github.com/Joseph-Ai-py",
+    "bio": "인공지능과 소프트웨어를 탐구하고, 아이디어를 실제로 사용할 수 있는 디지털 도구로 만들어 갑니다."
+  },
+  "projects": [
+    {
+      "id": "name-tag",
+      "title": "NAME TAG",
+      "category": "AI",
+      "status": "개발 중",
+      "featured": true,
+      "visual": "orbit",
+      "description": "시장·소비자·문화·디자인의 변화를 분석하는 브랜드 인텔리전스 프로젝트.",
+      "detail": "자료 수집에서 근거 추출, 분석, 트렌드 발견 및 보고서 제작으로 이어지는 연구 흐름을 탐색합니다. 현재 개발 중이며 완성된 상용 서비스로 소개하지 않습니다.",
+      "tags": [
+        "AI",
+        "Research",
+        "Branding"
+      ],
+      "repo": "https://github.com/Joseph-Ai-py/Name_Tag"
+    },
+    {
+      "id": "name-tag-v2",
+      "title": "NAME TAG V2",
+      "category": "AI",
+      "status": "연구 중",
+      "visual": "agent",
+      "description": "에이전트 기반 브랜드 리서치 아키텍처 실험.",
+      "detail": "복수의 AI 작업과 데이터 처리 흐름을 연결하는 연구 개발 프로젝트입니다. 기존 저장소에서 NAME TAG의 V2 폴더로 통합되었습니다. 성능과 품질은 별도 검증이 필요합니다.",
+      "tags": [
+        "AI Agent",
+        "Research"
+      ],
+      "repo": "https://github.com/Joseph-Ai-py/Name_Tag/tree/main/V2"
+    },
+    {
+      "id": "clustering",
+      "title": "Clustering Mini Lab",
+      "category": "AI",
+      "status": "체험 가능",
+      "featured": true,
+      "visual": "cluster",
+      "description": "점 데이터를 직접 생성하고 K-Means 군집화를 단계별로 실험합니다.",
+      "detail": "이 사이트에 새로 구현한 소형 K-Means 데모입니다. 데이터 패턴과 군집 수를 선택해 중심점의 이동을 살펴볼 수 있습니다. 기존 전체 실험실과 별개의 데모입니다.",
+      "tags": [
+        "K-Means",
+        "Visualization",
+        "JavaScript"
+      ],
+      "demo": "lab/clustering/",
+      "lab": true
+    },
+    {
+      "id": "neon-pulse",
+      "title": "NEON PULSE",
+      "category": "Game",
+      "status": "저장소 공개",
+      "featured": true,
+      "visual": "neon",
+      "description": "네온 스타일의 웹 아케이드 게임 프로젝트.",
+      "detail": "Game-Lab으로 통합한 웹 아케이드 게임입니다. 공개 저장소에서 소스를 확인할 수 있습니다. 실제 배포 동작은 별도 확인이 필요합니다.",
+      "tags": [
+        "Game",
+        "Web"
+      ],
+      "repo": "https://github.com/Joseph-Ai-py/Game-Lab/tree/main/neon-pulse",
+      "lab": true
+    },
+    {
+      "id": "neon-arena",
+      "title": "NEON PULSE ARENA",
+      "category": "Game",
+      "status": "비공개 연구",
+      "visual": "arena",
+      "description": "아케이드 게임의 아레나 실험 프로젝트.",
+      "detail": "현재 비공개 연구 저장소에 통합된 프로젝트입니다. 공개 소스 또는 실행 링크를 제공하지 않습니다.",
+      "tags": [
+        "Game",
+        "Web"
+      ],
+      "lab": true
+    },
+    {
+      "id": "bone-fracture",
+      "title": "Bone-Fracture",
+      "category": "AI",
+      "status": "비공개 연구",
+      "visual": "grid",
+      "description": "골절 관련 AI 학습·연구 프로젝트 저장소.",
+      "detail": "현재 비공개 연구 저장소에 통합된 프로젝트입니다. 공개 소스 또는 실행 링크를 제공하지 않습니다. 진단 성능이나 의료적 사용 가능성을 보증하지 않습니다.",
+      "tags": [
+        "AI",
+        "Research"
+      ]
+    },
+    {
+      "id": "pic2caption-kr",
+      "title": "pic2caption-kr",
+      "category": "AI",
+      "status": "이전 프로젝트",
+      "visual": "agent",
+      "description": "이미지와 한국어 캡션을 주제로 하는 프로젝트 저장소.",
+      "detail": "이전 프로젝트 기록입니다. 현재 공개 저장소 또는 실행 링크를 확인하지 못했습니다.",
+      "tags": [
+        "AI",
+        "Korean"
+      ]
+    },
+    {
+      "id": "personal-platform",
+      "title": "JOSEPH. Platform",
+      "category": "Web",
+      "status": "MVP",
+      "visual": "grid",
+      "description": "프로젝트, 실험 및 디지털 상품을 연결하는 개인 브랜드 웹사이트.",
+      "detail": "외부 라이브러리 없는 정적 웹사이트. 검색, 필터, 테마 전환, 콘텐츠 상세를 제공합니다.",
+      "tags": [
+        "Web",
+        "Node.js",
+        "Design"
+      ]
+    },
+    {
+      "id": "neural-playground",
+      "title": "Neural Network Playground",
+      "category": "AI",
+      "status": "공개 준비",
+      "visual": "cluster",
+      "description": "신경망의 결정 경계와 학습 과정을 탐색하는 실험.",
+      "detail": "기존 실험 프로젝트의 공개 주소와 정상 동작 확인 후 실행 링크를 등록할 예정입니다.",
+      "tags": [
+        "Neural Network",
+        "Learning"
+      ],
+      "lab": true
+    },
+    {
+      "id": "weather-plant",
+      "title": "Weather Plant",
+      "category": "Web",
+      "status": "저장소 공개",
+      "visual": "grid",
+      "description": "현실 날씨와 화분의 상태를 연결하는 실험.",
+      "detail": "Game-Lab에 통합되었습니다. 실제 외부 날씨 연결 및 배포 동작은 별도 확인이 필요합니다.",
+      "tags": [
+        "Web",
+        "Experiment"
+      ],
+      "lab": true,
+      "repo": "https://github.com/Joseph-Ai-py/Game-Lab/tree/main/weather-pot"
+    }
+  ],
+  "products": [
+    {
+      "id": "life",
+      "title": "LIFE",
+      "status": "출시 신청",
+      "subtitle": "PERSONAL OS",
+      "description": "일상과 할 일을 한 공간에서 관리하도록 설계한 Notion 템플릿.",
+      "features": [
+        "일상 기록 및 정리",
+        "할 일과 일정 관리",
+        "개인 대시보드"
+      ],
+      "price": null,
+      "purchaseUrl": null,
+      "visual": "life"
+    },
+    {
+      "id": "pro",
+      "title": "PRO",
+      "status": "출시 준비 중",
+      "subtitle": "ADVANCED PERSONAL OS",
+      "description": "목표, 프로젝트, 생산성을 더 체계적으로 관리하는 Notion 템플릿 기획.",
+      "features": [
+        "목표 및 프로젝트 관리",
+        "체계적인 생산성 워크플로",
+        "확장형 대시보드"
+      ],
+      "price": null,
+      "purchaseUrl": null,
+      "visual": "pro"
+    }
+  ]
+}
