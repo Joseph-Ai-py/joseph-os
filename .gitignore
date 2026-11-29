@@ -1,0 +1,6 @@
+dist/
+.classic-build/
+__pycache__/
+node_modules/
+
+*.log
