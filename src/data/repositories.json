@@ -7,35 +7,54 @@
       "url": "https://github.com/Joseph-Ai-py/24dot75",
       "branch": "main",
       "archived": false,
-      "visibility": "public"
+      "visibility": "public",
+      "language": "Jupyter Notebook",
+      "pushedAt": "2026-11-29T04:02:34Z"
     },
     {
       "name": "Education",
       "url": "https://github.com/Joseph-Ai-py/Education",
       "branch": "main",
       "archived": false,
-      "visibility": "public"
+      "visibility": "public",
+      "language": "Jupyter Notebook",
+      "pushedAt": "2026-11-28T09:12:30Z"
     },
     {
       "name": "Game-Lab",
       "url": "https://github.com/Joseph-Ai-py/Game-Lab",
       "branch": "main",
       "archived": false,
-      "visibility": "public"
+      "visibility": "public",
+      "language": "HTML",
+      "pushedAt": "2026-11-29T05:27:42Z"
+    },
+    {
+      "name": "joseph-os",
+      "url": "https://github.com/Joseph-Ai-py/joseph-os",
+      "branch": "main",
+      "archived": false,
+      "visibility": "public",
+      "language": "JavaScript",
+      "pushedAt": "2026-11-29T05:49:22Z"
     },
     {
       "name": "Name_Tag",
       "url": "https://github.com/Joseph-Ai-py/Name_Tag",
       "branch": "main",
       "archived": false,
-      "visibility": "public"
+      "visibility": "public",
+      "language": "Python",
+      "pushedAt": "2026-11-29T05:02:43Z"
     },
     {
       "name": "Personal-Lab",
       "url": "https://github.com/Joseph-Ai-py/Personal-Lab",
       "branch": "main",
       "archived": false,
-      "visibility": "public"
+      "visibility": "public",
+      "language": "TypeScript",
+      "pushedAt": "2026-11-29T05:39:54Z"
     }
   ]
 }
