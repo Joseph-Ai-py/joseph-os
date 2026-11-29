@@ -1,0 +1,92 @@
+name: Sync repositories and build site
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: joseph-site-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh public GitHub catalog
+        run: npm run sync:repos -- --fallback
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: npm run test:unit
+      - run: npm run test:deploy
+      - run: npm run test:http
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'schedule'
+        with:
+          python-version: '3.12'
+      - name: HTTP and browser smoke tests
+        if: github.event_name != 'schedule'
+        run: |
+          python -m pip install -r tests/requirements.txt
+          python -m playwright install --with-deps chromium
+          npm run test:live
+      - name: Persist refreshed snapshot on scheduled/manual runs
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data/repositories.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh public repository snapshot'
+            git push origin HEAD:main
+          fi
+      - name: Configure GitHub Pages (opt-in)
+        id: pages
+        if: vars.DEPLOY_TARGET == 'github-pages'
+        uses: actions/configure-pages@v5
+      - name: Build selected deployment
+        env:
+          SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joseph-static-site
+          path: dist/
+          include-hidden-files: true
+      - name: Upload Pages artifact (opt-in)
+        if: vars.DEPLOY_TARGET == 'github-pages'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Request Cloudflare build (optional scheduled refresh)
+        if: vars.DEPLOY_TARGET == 'cloudflare' && github.event_name != 'push'
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$DEPLOY_HOOK" ]; then
+            curl --fail --silent --show-error --max-time 30 -X POST "$DEPLOY_HOOK" -o /dev/null
+          else
+            echo 'No hook configured; Git integration handles snapshot pushes if configured.'
+          fi
+  deploy-pages:
+    if: vars.DEPLOY_TARGET == 'github-pages' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
